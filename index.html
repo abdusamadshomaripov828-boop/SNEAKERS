@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneakers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">sneakers</div>
+
+    <nav>
+      <a href="#">Collections</a>
+      <a href="#">Men</a>
+      <a href="#">Women</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="user">
+
+      <img src="cart.png" id="cartIcon">
+
+      <img src="./img/Oval.png" class="avatar">
+
+    </div>
+
+    <div class="cart-box" id="cartBox">
+
+      <h3>Cart</h3>
+
+      <div id="cartContent">
+        <p class="empty">Your cart is empty</p>
+      </div>
+
+      <button class="checkout">Checkout</button>
+
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <div class="left">
+
+      <img src="./img/kottasi1.png" id="bigImage" class="big">
+
+      <div class="small-images">
+
+        <img src="./img/2chisi.png" onclick="changeImage(this)">
+        <img src="./img/3chisi.png" onclick="changeImage(this)">
+        <img src="./img/4chisi.png" onclick="changeImage(this)">
+        <img src="./img/kottasi1.png" onclick="changeImage(this)">
+
+      </div>
+
+    </div>
+
+
+    <div class="right">
+
+      <p class="company">SNEAKER COMPANY</p>
+
+      <h1>Fall Limited Edition Sneakers</h1>
+
+      <p class="desc">
+        These low-profile sneakers are your perfect casual wear companion.
+        Featuring a durable rubber outer sole.
+      </p>
+
+      <div class="price">
+
+        <h2>$125.00</h2>
+
+        <span class="sale">50%</span>
+
+      </div>
+
+      <del>$250.00</del>
+
+
+      <div class="buy">
+
+        <div class="counter">
+
+          <button onclick="minus()">-</button>
+
+          <span id="count">0</span>
+
+          <button onclick="plus()">+</button>
+
+        </div>
+
+        <button class="addCart" onclick="addToCart()">Add to cart</button>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

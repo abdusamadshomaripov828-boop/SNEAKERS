@@ -1,0 +1,152 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: white;
+    position: relative;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #444;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.avatar {
+    width: 40px;
+    border-radius: 50%;
+}
+
+.cart-box {
+    position: absolute;
+    right: 80px;
+    top: 70px;
+    width: 250px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    display: none;
+}
+
+.checkout {
+    width: 100%;
+    padding: 10px;
+    background: orange;
+    border: none;
+    color: white;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    gap: 80px;
+    padding: 80px;
+}
+
+.left {
+    width: 400px;
+}
+
+.big {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.small-images {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.small-images img {
+    width: 80px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.company {
+    color: orange;
+    font-weight: bold;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.sale {
+    background: #ffe5d0;
+    color: orange;
+    padding: 5px 8px;
+    border-radius: 6px;
+}
+
+.buy {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.counter {
+    background: #eee;
+    padding: 10px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.counter button {
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.addCart {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.cart-item img {
+    width: 40px;
+}
+
+.delete {
+    cursor: pointer;
+}
+
+.empty {
+    color: #888;
+    text-align: center;
+}
